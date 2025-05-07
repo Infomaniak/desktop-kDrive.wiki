@@ -2,7 +2,7 @@
 
 ## Overview
 
-The `SnapshotRevision` is a mechanism introduced (in 3.7.0) to efficiently track changes in snapshots. It operates at two levels: the **Snapshot Level** and the **Snapshot Item Level**, enabling the system to avoid redundant checks for files and directories that have not been modified since the last synchronization.
+The `SnapshotRevision` is a mechanism introduced (in 3.7.0) to efficiently track changes in snapshots. It operates at two levels: the **Snapshot Level** and the **Snapshot Item Level**, enabling the application to avoid redundant checks for files and directories that have not been modified since the last synchronization.
 
 This document explains how `SnapshotRevision` works and how the `ComputeFSOperationWorker` leverages it to optimize synchronization processes.
 
