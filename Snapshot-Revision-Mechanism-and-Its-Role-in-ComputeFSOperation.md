@@ -17,7 +17,7 @@ At the snapshot level, the `Snapshot` class maintains a **revision handler** (`S
 
 ### Key Functions:
 - `Snapshot::revision()`: Returns the current revision of the snapshot.
-- `Snapshot::lastChangeRevision(itemId)`: Fetches the last revision when a specific item was changed (see: Snapshot Item Level)
+- `Snapshot::lastChangeRevision(itemId)`: Fetches the revision in wich the item was changed for the last time (see: Snapshot Item Level)
 
 ---
 
