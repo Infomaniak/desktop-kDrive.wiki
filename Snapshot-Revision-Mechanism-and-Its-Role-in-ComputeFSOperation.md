@@ -13,7 +13,7 @@ This document explains how `SnapshotRevision` works and how the `ComputeFSOperat
 At the snapshot level, the `Snapshot` class maintains a **revision handler** (`SnapshotRevisionHandler`) that is used to track the overall state of the snapshot. Each time a significant change occurs within the snapshot (e.g., a file is added, deleted, or modified), we increments the revision number. This ensures that the snapshot's state is always associated with a unique revision.
 
 ### Key Features:
-1. **Revision Tracking**: A unique revision numbers is associated with each state of the snapshot.
+1. **Revision Tracking**: A unique revision number is associated with each state of the snapshot.
 
 ### Key Functions:
 - `Snapshot::revision()`: Returns the current revision of the snapshot.
